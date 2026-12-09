@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครบัญชี - Logitech G</title>
+</head>
+<body>
+  <h1 align="center">logitech G</h1>
+  <h2 align="center">สร้างบัญชี</h2>
+  <p align="center">กรอกข้อมูลในช่องนี้ทั้งหมดเพื่อสร้าง Logi ID</p>
+
+  <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+
+  <center>
+  <table>
+    <tr>
+      <td>
+
+        <p>
+          <label for="name">ชื่อ</label><br>
+          <input type="text" id="name" name="name" required style="width: 500px;">
+        </p>
+
+        <p>
+          <label for="surname">นามสกุล</label><br>
+          <input type="text" id="surname" name="surname" required style="width: 500px;">
+        </p>
+
+        <p>
+          <label for="day">วันเกิด</label><br>
+           <select id="day" name="day" required style="width: 150px;">
+           <option value="">วัน</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20">20</option>
+            <option value="21">21</option>
+            <option value="22">22</option>
+            <option value="23">23</option>
+            <option value="24">24</option>
+            <option value="25">25</option>
+            <option value="26">26</option>
+            <option value="27">27</option>
+            <option value="28">28</option>
+            <option value="29">29</option>
+            <option value="30">30</option>
+            <option value="31">31</option>
+        </select>
+        
+        <select id="month" name="month" required style="width: 150px;">
+          <option value="">เดือน</option>
+            <option value="1">มกราคม</option>
+            <option value="2">กุมภาพันธ์</option>
+            <option value="3">มีนาคม</option>
+            <option value="4">เมษายน</option>
+            <option value="5">พฤษภาคม</option>
+            <option value="6">มิถุนายน</option>
+            <option value="7">กรกฎาคม</option>
+            <option value="8">สิงหาคม</option>
+            <option value="9">กันยายน</option>
+            <option value="10">ตุลาคม</option>
+            <option value="11">พฤศจิกายน</option>
+            <option value="12">ธันวาคม</option>
+        </select>
+
+        <input type="number" id="year" name="year"
+               placeholder="ปี" min="1000" max="2026"
+               required style="width: 190px;">
+      </p>
+
+      <p>
+        <label for="email">อีเมล</label><br>
+        <input type="email" id="email" name="email"
+            required autocomplete="email" style="width: 500px;">
+      </p>
+
+      <p>
+        <label for="password">รหัสผ่าน</label><br>
+        <input type="password" id="password" name="password"
+               required minlength="10" autocomplete="new-password" style="width: 500px;">
+      <button type="button">👁</button>
+      <br>
+        <a href="#" target="_blank" style="float: left;">ใช้ PASSKEY แทน</a>
+            </p>
+
+      </td>
+    </tr>
+  </table>
+  </center>
+
+    <center>
+      <table width="550">
+       <tr>
+        <td>
+          <p>
+           <input type="checkbox" id="accept" name="accept" value="yes">
+           <label for="accept">ฉันต้องการตลาดจาก Logitech ที่ปรับแต่งให้เหมาะกับฉัน คุณสามารถยกเลิกการสมัครได้ทุกเมื่อ ดู<a href="#" target="_blank">นโยบายความเป็นส่วนตัว</a></label>ของเรา
+          </p>
+          <p align="center">การสร้างบัญชีแสดงว่า คุณยอมรับ<a href="#" target="_blank">เงื่อนไขการบริการ</a> และได้ตรวจสอบ<a href="#" target="_blank">นโยบายความเป็นส่วนตัว</a>เรียบร้อยแล้ว คุณตกลงที่จะรับข้อความตัวอักษรและ/หรือการสื่อสารทางอีเมล ไซต์แห่งนี้ได้รับการปกป้องโดย hCaptcha และใช้<a href="#" target="_blank">นโยบายความเป็นส่วนตัว</a>และ<a href="#" target="_blank">ข้อกำหนดการให้บริการ</a>ของผู้ให้บริการดังกล่าว
+          </p>
+        </td>
+        </tr>
+      </table>
+    </center>
+
+    
+     <p align="center">
+     <button type="submit" style="width: 550px; height: 40px; font-size: 16px; background-color: #00A1E0; color: white; border: none; border-radius: 5px;">
+      สร้าง
+     </button>
+    </p>
+
+  </form>
+
+<hr>
+<p align="center">หรือ</p>
+<hr>
+
+    <p align="center">
+      <a href="#" target="_blank">มีบัญชีอยู่แล้วใช่ไหม เข้าสู่ระบบ</a>
+    </p> 
+
+</body>
+</html>
