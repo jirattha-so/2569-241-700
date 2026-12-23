@@ -1,4 +1,4 @@
-console.log('Hello, World!')
+console.log('Hello, World')
 
 let score = 70
 score = 85
